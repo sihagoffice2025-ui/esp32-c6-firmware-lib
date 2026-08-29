@@ -1,0 +1,17 @@
+version: "1.0.0"
+description: "ESP32-C6 Firmware Library - Comprehensive firmware development framework"
+url: "https://github.com/sihagoffice2025-ui/esp32-c6-firmware-lib"
+dependencies:
+  esp-idf: ">=5.4.1"
+
+documentation: "docs/"
+changelog: "CHANGELOG.md"
+
+tags:
+  - esp32c6
+  - firmware
+  - library
+  - risc-v
+  - wifi
+  - ble
+  - iot

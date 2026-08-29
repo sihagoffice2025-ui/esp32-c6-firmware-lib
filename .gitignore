@@ -1,0 +1,30 @@
+# Build artifacts
+build/
+dist/
+*.o
+*.a
+*.so
+*.elf
+*.bin
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ESP-IDF
+.env
+.venv
+venv/
+__pycache__/
+*.pyc
+
+# Dependencies
+components/*/managed_components/
+
+# Temporary files
+*.tmp
+.cache/
